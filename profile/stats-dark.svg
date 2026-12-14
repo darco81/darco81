@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Dariusz's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 25, Total Commits  (last year) : 16019, Total PRs: 5794, Total Issues: 12, Contributed to (last year): 15</desc>
+        <desc id="descId">Total Stars Earned: 25, Total Commits  (last year) : 16995, Total PRs: 5924, Total Issues: 12, Contributed to (last year): 15</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 79.24446087191275;
+        stroke-dashoffset: 79.24446071830636;
       }
     }
   
@@ -177,7 +177,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >16k</text>
+      >17k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >5.8k</text>
+      >5.9k</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
